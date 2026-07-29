@@ -1,0 +1,18 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Heavy Files & Data (NE PAS ENVOYER SUR GITHUB)
+data/
+models/
+*.zip
+*.npy
+*.pth
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+*.log

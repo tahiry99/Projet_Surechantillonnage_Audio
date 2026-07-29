@@ -1,0 +1,7 @@
+Expérience,Accuracy (%),Macro F1,Weighted F1
+ResNet18 (Baseline / No Aug),94.30%,0.9446,0.9426
+ResNet18 + SpecAugment,94.82%,0.9501,0.9483
+ResNet18 + Weighted Loss,84.97%,0.8450,0.8394
+ResNet18 + Borderline-SMOTE,75.13%,0.7645,0.7559
+ResNet18 + ADASYN,78.24%,0.7441,0.7711
+ResNet18 + SMOTE-Tomek,78.50%,0.7765,0.7865
